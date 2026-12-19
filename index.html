@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07090D">
+  <title>Runsheet Flow — Make Your Business Flow</title>
+  <meta name="description" content="24/7 AI voice reception, calendar booking, tech dispatch, and workflow automation for HVAC, plumbing, and home-service teams.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Runsheet Flow home">
+        <img
+          class="brand-logo"
+         <img src="assets/runsheet-flow-logo-SM-3.jpg" alt="Runsheet Flow logo" class="brand-logo">
+      </a>
+
+      <button
+        class="mobile-toggle"
+        id="mobile-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary">
+        <a href="#ledger">Dispatch Flow</a>
+        <a href="#visuals">Field Slots</a>
+        <a href="#roi">ROI Estimate</a>
+        <a class="nav-cta" href="#contact">Talk With Us ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- BROADSHEET + FIELD-REPORT HERO -->
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="kicker">HOME-SERVICE OPERATIONS &amp; DISPATCH</p>
+        <h1>Every service call answered.<br>Every open slot booked.</h1>
+        <p class="lead">
+          Runsheet Flow pairs 24/7 AI voice reception with calendar scheduling and tech dispatch—built for HVAC, plumbing, and home-service owners who cannot afford missed calls.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Start a Walkthrough ↗</a>
+          <a class="btn btn-ghost" href="#ledger">Inspect Call Ledger ↓</a>
+        </div>
+      </div>
+
+      <figure class="hero-visual">
+        <img
+          src="./assets/hero-business-in-motion.png"
+          alt="Runsheet Flow home-service dispatch operations and call workflow"
+        >
+        <figcaption class="visual-caption">
+         <span>RUNSHEET FLOW // LIVE OPS</span>
+          <span>24/7 COVERAGE</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- DISPATCH LEDGER (OPTION B) -->
+    <section class="ledger-section wrap" id="ledger">
+      <div class="section-head">
+        <p class="kicker">01 // DISPATCH LEDGER</p>
+        <h2>How calls move from ring to booked job</h2>
+      </div>
+
+      <div class="ledger-grid">
+        <div class="ledger-index" role="tablist" aria-label="Service call scenarios">
+          <button type="button" class="ledger-row is-active" data-scenario="emergency" aria-pressed="true">
+            <span class="ledger-num">01</span>
+            <span class="ledger-meta">
+              <strong>After-Hours No-Cool</strong>
+              <small>Urgent HVAC · Priority Dispatch</small>
+            </span>
+            <span class="ledger-tag">2.1s</span>
+          </button>
+
+          <button type="button" class="ledger-row" data-scenario="overflow" aria-pressed="false">
+            <span class="ledger-num">02</span>
+            <span class="ledger-meta">
+              <strong>Peak-Hour Overflow</strong>
+              <small>Plumbing Leak · Calendar Slot</small>
+            </span>
+            <span class="ledger-tag">1.8s</span>
+          </button>
+
+          <button type="button" class="ledger-row" data-scenario="maintenance" aria-pressed="false">
+            <span class="ledger-num">03</span>
+            <span class="ledger-meta">
+              <strong>Tune-Up &amp; Quote Lead</strong>
+              <small>Routine Visit · CRM Log</small>
+            </span>
+            <span class="ledger-tag">2.3s</span>
+          </button>
+        </div>
+
+        <aside class="ledger-sheet" aria-live="polite">
+          <div class="sheet-top">
+            <span id="sheet-code">ENTRY // 01 · AFTER-HOURS NO-COOL</span>
+            <span id="sheet-timing">PICKUP 0.4s · TOTAL 2.1s</span>
+          </div>
+          <h3 id="sheet-title">AC blowing warm air; homeowner requests morning tech</h3>
+          <p id="sheet-summary">Caller reports indoor temperature at 82°F with outside unit humming. Slot held and tech brief prepared.</p>
+
+          <div class="sheet-steps" id="sheet-steps">
+            <div><span>INBOUND</span><strong>Answered immediately without hold music</strong></div>
+            <div><span>TRIAGE</span><strong>Captured address, symptom, and urgency level</strong></div>
+            <div><span>CALENDAR</span><strong>Held 7:30 AM–9:00 AM service window</strong></div>
+            <div><span>DISPATCH</span><strong>Sent structured summary to on-call tech &amp; CRM</strong></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- FIELD-REPORT VISUAL SLOTS FOR FUTURE UPLOADS (OPTION C + A) -->
+    <section class="visuals-section wrap" id="visuals">
+      <div class="section-head">
+       <p class="kicker">02 // WORKFLOW ARCHITECTURE</p>
+        <h2>How calls turn into booked jobs—end to end</h2>
+
+      <div class="slot-list">
+        <article class="slot-item">
+          <div class="slot-media">
+  <img src="assets/ai-voice-receptionist.jpeg" alt="24/7 AI Voice Receptionist answering and triaging incoming calls" class="slot-img">
+</div>
+          <div class="slot-copy">
+            <span class="slot-label">VOICE &amp; TRIAGE</span>
+            <h3>24/7 AI Voice Receptionist</h3>
+            <p>Answers missed, after-hours, and busy-line calls, collects job details, and routes urgent vs. standard work cleanly.</p>
+          </div>
+        </article>
+
+        <article class="slot-item">
+          <div class="slot-media">
+  <img src="assets/booking-dispatch.jpeg" alt="Instant Calendar Booking and Tech Alert dispatch workflow" class="slot-img">
+</div>
+          <div class="slot-copy">
+            <span class="slot-label">BOOKING &amp; DISPATCH</span>
+            <h3>Instant Calendar Booking &amp; Tech Alert</h3>
+            <p>Checks open schedule windows and sends clear job briefs to your team so techs show up prepared.</p>
+          </div>
+        </article>
+
+        <article class="slot-item">
+          <div class="slot-media">
+  <img src="assets/crm-automation.jpeg" alt="CRM and lead follow-up automation workflow" class="slot-img">
+</div>
+          <div class="slot-copy">
+            <span class="slot-label">CRM &amp; AUTOMATION</span>
+            <h3>HubSpot Follow-Up &amp; Web Leads</h3>
+            <p>Captures inquiries from your site and workflows into HubSpot so no lead slips through the cracks.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ROI LEDGER + HUBSPOT CONTACT FORM -->
+    <section class="bottom-split wrap" id="roi">
+      <div class="roi-box">
+        <p class="kicker">03 // MISSED-CALL ESTIMATE</p>
+        <h2>Model missed call value</h2>
+        <p class="roi-note">Illustrative estimate only (45% booking assumption × 4.33 weeks/month).</p>
+
+        <div class="slider-group">
+          <div class="slider-meta">
+            <label for="missed-calls">Missed calls / week</label>
+            <output id="missed-calls-val" for="missed-calls">12 calls</output>
+          </div>
+          <input id="missed-calls" type="range" min="1" max="60" value="12" step="1">
+        </div>
+
+        <div class="slider-group">
+          <div class="slider-meta">
+            <label for="ticket-value">Average job ticket</label>
+            <output id="ticket-value-val" for="ticket-value">$500</output>
+          </div>
+          <input id="ticket-value" type="range" min="100" max="3000" value="500" step="50">
+        </div>
+
+        <div class="roi-output">
+          <span class="roi-label">ESTIMATED MONTHLY VALUE</span>
+          <strong id="roi-monthly">$11,691<span>/mo</span></strong>
+          <small id="roi-annual">$140,292 / year illustrative</small>
+        </div>
+      </div>
+
+      <form class="intake-form" id="contact">
+        <p class="kicker">04 // DIRECT INTAKE</p>
+        <h2>Connect your workflow</h2>
+        <p class="form-sub">Submits directly to your configured Make.com webhook for HubSpot CRM.</p>
+
+        <div class="field">
+          <label for="full-name">Your name</label>
+          <input id="full-name" name="name" type="text" required placeholder="Jordan Rivera">
+        </div>
+
+        <div class="field">
+          <label for="business-name">Business name</label>
+          <input id="business-name" name="business" type="text" required placeholder="Rivera Air &amp; Plumbing">
+        </div>
+
+        <div class="field">
+          <label for="email">Work email</label>
+          <input id="email" name="email" type="email" required placeholder="jordan@riveraservice.com">
+        </div>
+
+        <div class="field">
+          <label for="service-need">Primary need</label>
+          <select id="service-need" name="service" required>
+            <option value="">Select a workflow</option>
+            <option value="AI Voice Receptionist">AI Voice Receptionist</option>
+            <option value="Calendar Booking & Tech Dispatch">Calendar Booking &amp; Tech Dispatch</option>
+            <option value="CRM & Lead Follow-up">CRM &amp; Lead Follow-up</option>
+            <option value="Workflow Automation">Workflow Automation</option>
+            <option value="Website Build">Website Build</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="project-notes">Current setup or notes</label>
+          <textarea id="project-notes" name="notes" rows="3" placeholder="Tell us about your call volume, calendar, or HubSpot setup..."></textarea>
+        </div>
+
+        <button class="btn btn-primary btn-full" type="submit">Send to Workflow ↗</button>
+        <p class="form-status" id="form-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+ <footer class="site-footer wrap">
+      <div class="footer-brand">
+        <img src="assets/runsheet-flow-logo-circle.png" alt="RunSheet Flow logo" class="footer-logo" style="width:44px; height:44px; max-width:44px; max-height:44px; object-fit:cover; border-radius:50%; border:1px solid rgba(184,255,0,0.45); display:block; flex-shrink:0;">
+        <span>RUNSHEET FLOW — Make Your Business Flow.</span>
+      </div>
+      <span>© <span id="current-year"></span> Runsheet Flow</span>
+    </footer>
+</body>
+</html>
