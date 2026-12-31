@@ -30,13 +30,27 @@ html {
   scroll-padding-top: 80px;
 }
 
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+
 body {
   margin: 0;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-body);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+}
+
+main {
+  flex: 1 0 auto;
 }
 
 body::after {
@@ -49,14 +63,29 @@ body::after {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'%3E%3Cfilter id='grain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23grain)' opacity='.7'/%3E%3C/svg%3E");
 }
 
-img {
+img,
+canvas,
+svg,
+video {
   display: block;
   max-width: 100%;
+  height: auto;
 }
 
 a, button, input, select, textarea {
   font: inherit;
   color: inherit;
+}
+
+a,
+button {
+  touch-action: manipulation;
+}
+
+input,
+select,
+textarea {
+  font-size: 16px;
 }
 
 a:focus-visible,
@@ -95,6 +124,7 @@ h1, h2, h3 {
   position: sticky;
   top: 0;
   z-index: 30;
+  padding-top: env(safe-area-inset-top, 0px);
 }
 
 .header-inner {
@@ -625,6 +655,7 @@ input[type="range"]::-moz-range-thumb {
 .intake-form textarea {
   width: 100%;
   padding: 10px 12px;
+  font-size: 16px;
   border-radius: 4px;
   border: 1px solid #334155;
   background: #0f172a;
@@ -695,7 +726,7 @@ input[type="range"]::-moz-range-thumb {
 
 /* Footer */
 .site-footer {
-  padding: 28px 0;
+  padding: 28px 0 calc(28px + env(safe-area-inset-bottom, 0px));
   border-top: 1px solid var(--border);
 }
 
@@ -753,12 +784,12 @@ input[type="range"]::-moz-range-thumb {
   .nav-menu {
     display: none;
     position: absolute;
-    top: 80px;
+    top: calc(80px + env(safe-area-inset-top, 0px));
     left: 0;
     right: 0;
     background: var(--bg);
     border-bottom: 1px solid var(--border);
-    padding: 16px 20px;
+    padding: 16px 20px calc(16px + env(safe-area-inset-bottom, 0px));
     flex-direction: column;
     align-items: flex-start;
     gap: 14px;
